@@ -19,6 +19,7 @@
   <img src="https://img.shields.io/badge/transport-Streamable%20HTTP-blue" alt="Streamable HTTP" />
   <img src="https://img.shields.io/badge/auth-OAuth%202.0-green" alt="OAuth 2.0" />
   <img src="https://img.shields.io/badge/MCP-2025--11--25-purple" alt="MCP spec" />
+  <a href="https://www.tensorblock.co/mcp/servers/github-yeshello-app-mcp-1eea42fe"><img src="https://mcp-index.tensorblock.co/v1/servers/github-yeshello-app-mcp-1eea42fe/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 ---
